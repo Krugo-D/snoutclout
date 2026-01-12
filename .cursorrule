@@ -1,0 +1,21 @@
+# SnoutCloud Workspace Rules
+
+## Local Development Ports
+- Frontend (Next.js): localhost:3009
+- Backend: localhost:4009 (Supabase is cloud but local API proxying might use this)
+
+## Development Commands
+- Start dev server: `yarn dev` (runs on port 3009)
+- Build: `yarn build`
+- Lint: `yarn lint`
+
+## Environment
+- Backend code stays in English for debugging
+- UI text should be in Vietnamese for hotel staff and dog owners
+- Use `.env.local` for Supabase credentials
+
+## Code Style
+- TypeScript strict mode
+- Use Zod for validation
+- Server Actions for backend logic
+- Tailwind CSS for styling
