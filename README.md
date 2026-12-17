@@ -1,5 +1,7 @@
 # SnoutCloud 🐕
 
+> Side project from January 2026. A prototype, not maintained.
+
 A multi-tenant dog hotel management and booking system built with Next.js, Supabase, and deployed on Railway.
 
 ## Features
